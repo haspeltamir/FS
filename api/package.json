@@ -1,0 +1,28 @@
+{
+    "name": "fs-api",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "description": "Express + Mongoose API (scaffolded in FS folder).",
+    "scripts": {
+        "dev": "nodemon --watch src --ext js,json --exec node src/index.js",
+        "start": "node src/index.js",
+        "seed": "node src/scripts/seed-notes.js",
+        "seed:fees": "node src/scripts/seed-fees.js",
+        "smoke:fees": "node src/scripts/smoke-fees.js",
+        "dedupe:fees": "node src/scripts/dedupe-fees.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.7",
+        "express": "^5.1.0",
+        "helmet": "^8.1.0",
+        "mongoose": "^8.19.3"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.10"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}

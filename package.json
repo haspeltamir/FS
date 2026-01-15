@@ -1,0 +1,13 @@
+{
+    "name": "fs",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "npm --prefix api run dev",
+        "start": "npm --prefix api run start",
+        "install": "npm --prefix api install",
+        "seed": "npm --prefix api run seed",
+        "seed:fees": "npm --prefix api run seed:fees",
+        "dedupe:fees": "npm --prefix api run dedupe:fees"
+    }
+}
